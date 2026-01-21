@@ -20,7 +20,7 @@
     "@nuxt/eslint-config": "^1.9.0",
     "eslint": "^9.35.0",
     "vue-tsc": "^3.0.7",
-    "wrangler": "4.37.0"
+    "wrangler": "4.59.1"
   },
   "packageManager": "pnpm@10.12.1",
   "pnpm": {
